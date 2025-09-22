@@ -7,7 +7,7 @@ A passionate programmer exploring **Python**, **Linux**, and **automation**.
 
 ### 🐍 Python
 - [Snake Game](https://github.com/IgorMe1nyk/snake-game) – Classic snake game in Python.
-- [Pong Game](https://github.com/IgorMe1nyk/pong-game) – Pong clone built with `pygame`.
+- [Pong Game](https://github.com/IgorMe1nyk/pong-game) – Pong clone built with Python using Turtle graphics.
 
 ### 🐧 Linux / Shell
 - [Linux Scripts](https://github.com/IgorMe1nyk/linux-scripts) – Handy shell scripts for automation.
